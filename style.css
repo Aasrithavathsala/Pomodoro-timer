@@ -82,5 +82,19 @@ button:hover{
     flex-wrap: wrap;
     margin: 15px 0;
 }
+footer{
+    text-align: center;
+    background-color: #C7A9DF;
+    padding: 15px 10px;
+    border-radius: 15px;
+}
+footer p:last-child{
+    font-size: 15px;
+    font-weight: normal;
+}
+footer p:first-child{
+    font-size: 17px;
+    font-weight: bold;
+}
 
 
