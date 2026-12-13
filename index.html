@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's focus!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+    <h1>Pomodoro Timer</h1>
+    <p>This will be your little space to focus and get things done!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Focus time!</h2>
+            <div class="timer-circle">
+            <p id="TimerDisplay">25:00</p>
+            </div>
+            <div class="timer-controls">
+            <button id="StartTimer">Start</button>
+            <button id="PauseTimer">Pause</button>
+            <button id="ResetTimer">Reset</button>
+            </div>
+            <div class="mode-buttons">
+            <button id="ShortBreak">Short Break</button>
+            <button id="LongBreak">Long Break</button>
+            <button id="FocusMode">Focus Mode</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Today's tasks:</h2>
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button id="addTask">Add Task</button>
+            <ul id="taskList">
+            </ul>
+             <p id="encouragement"></p>
+        </section>
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
